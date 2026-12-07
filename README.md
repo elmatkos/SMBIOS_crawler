@@ -30,7 +30,8 @@ No external dependencies — Python standard library only (`ctypes`, `struct`, `
 A single self-contained HTML file (no external assets, dark/light theme aware) with:
 
 - A summary header (SMBIOS version, structure count, system identity, BIOS version)
-- A sidebar index grouped by structure type
+- A sidebar index grouped by structure type; the header stays fixed while the index and the
+  structure list scroll independently
 - One card per structure instance with a decoded field table and a collapsible raw hex/string dump
 - A client-side text filter over every field, type, and handle
 
@@ -45,7 +46,7 @@ Array, Memory Device, Memory Array Mapped Address, Hardware Security, System Boo
 IPMI Device, System Power Supply, Additional Information, Onboard Devices Extended, TPM Device.
 
 Every other structure type is still walked and shown (raw hex + string table), just not
-field-decoded yet — see `CLAUDE.md` for how to add a decoder for a new type.
+field-decoded yet — see `project.md` for how to add a decoder for a new type.
 
 ## Validation
 
