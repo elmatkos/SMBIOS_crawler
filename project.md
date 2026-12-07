@@ -1,6 +1,6 @@
-# CLAUDE.md
+# project.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+Project instructions for working with code in this repository.
 
 ## What this is
 
@@ -12,7 +12,7 @@ human-readable fields, and writes a single self-contained HTML report.
 
 ```
 # Run against the live system, writes report.html
-C:\Users\elmatkos\AppData\Local\Programs\Python\Python312\python.exe smbios_crawler.py
+python smbios_crawler.py
 
 # Choose output path, save a raw dump for later replay, open in browser
 python smbios_crawler.py --output out.html --dump raw.bin --open
